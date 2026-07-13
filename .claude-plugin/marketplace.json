@@ -9,10 +9,12 @@
       "name": "komunejo",
       "source": {
         "source": "github",
-        "repo": "komunejo/komunejo"
+        "repo": "komunejo/komunejo",
+        "ref": "v0.2.1",
+        "sha": "13754d97640206a9fb8bec0af3bf33bc3172d054"
       },
       "description": "The kernel: creates and maintains collaboration spaces — natural language on top, typed and validated records underneath.",
-      "version": "0.1.0"
+      "version": "0.2.1"
     }
   ]
 }
